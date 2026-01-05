@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Google</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="top-links">
+    <a href="https://mail.google.com/mail/u/0/">Gmail</a>
+    <a href="https://www.google.com/imghp?hl=EN">Images</a>
+    <div class="profile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1NKm8lHytRsJtc7-HznLebpwelAL7Uu_-YQ&s" alt="Profile"></div>
+  </div>
+</header>
+
+<main>
+  <!-- Google Logo -->
+  <div class="logo">
+    <span class="blue">G</span>
+    <span class="red">o</span>
+    <span class="yellow">o</span>
+    <span class="blue">g</span>
+    <span class="green">l</span>
+    <span class="red">e</span>
+  </div>
+
+  <!-- Search Form -->
+  <form onsubmit="googleSearch(event)">
+    <div class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        autocomplete="off"
+        autofocus
+      />
+    </div>
+
+    <div class="buttons">
+      <button type="submit">Google Search</button>
+      <button type="button" onclick="images()"><a href="https://www.google.com/imghp?hl=EN">Google images</a></button>
+    </div>
+  </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
